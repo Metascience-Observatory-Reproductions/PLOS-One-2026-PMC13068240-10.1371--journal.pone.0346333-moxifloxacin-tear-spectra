@@ -1,0 +1,387 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1371--journal.pone.0346333",
+  "run_id": "r_rng_2a196d5ed14e268d",
+  "paper_metadata": {
+    "authors": "Lionel Sebbag, Bar Fruchter, Daphne Kenin, Dikla Arad, Oren Pe’er",
+    "journal": "PLOS One",
+    "year": 2026,
+    "doi": "10.1371/journal.pone.0346333",
+    "journal_normalized": "PLOS One",
+    "authors_list": [
+      {
+        "given": "Lionel",
+        "family": "Sebbag",
+        "full": "Lionel Sebbag"
+      },
+      {
+        "given": "Bar",
+        "family": "Fruchter",
+        "full": "Bar Fruchter"
+      },
+      {
+        "given": "Daphne",
+        "family": "Kenin",
+        "full": "Daphne Kenin"
+      },
+      {
+        "given": "Dikla",
+        "family": "Arad",
+        "full": "Dikla Arad"
+      },
+      {
+        "given": "Oren",
+        "family": "Pe’er",
+        "full": "Oren Pe’er"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_pone_0346333_s001_baseline_spectra_numpy_legacy_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "pone.0346333.s001.xlsx sheet Baseline spectra, columns 'Tears (AU)', 'HA (AU)', 'XHA (AU)…",
+      "description": "pone.0346333.s001.xlsx sheet Baseline spectra, columns 'Tears (AU)', 'HA (AU)', 'XHA (AU)', 'Tears + HA (AU' and 1 more: 185 values in 5 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(42) (largest residual 4.9e-16 of the value range; a chance match this close is expected about 10^-114 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "pone.0346333.s001.xlsx sheet Baseline spectra, columns 'Tears (AU)', 'HA (AU)', 'XHA (AU)', 'Tears + HA (AU' and 1 more, cells B2:B38",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "pone.0346333.s001.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:uniform:w1",
+        "seed": 42,
+        "stream_position": 94,
+        "n_values": 185,
+        "n_blocks": 5,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 378.0,
+        "log10_chance": -113.8,
+        "sheet": "Baseline spectra",
+        "column": "Tears (AU)",
+        "cells": [
+          "B2:B38"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          0.008841,
+          0.005607,
+          0.01566,
+          0.006663,
+          0.01159,
+          0.008026,
+          0.018436,
+          0.012131,
+          0.013449,
+          0.015433,
+          0.00709,
+          0.014066,
+          0.013098,
+          0.008046,
+          0.019143,
+          0.013983,
+          0.015422,
+          0.018207,
+          0.014365,
+          0.009435
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          0.008841,
+          0.005607,
+          0.01566,
+          0.006663,
+          0.01159,
+          0.008026,
+          0.018436,
+          0.012131,
+          0.013449,
+          0.015433,
+          0.00709,
+          0.014066,
+          0.013098,
+          0.008046,
+          0.019143,
+          0.013983,
+          0.015422,
+          0.018207,
+          0.014365,
+          0.009435
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform:w1",
+            "seed": 42,
+            "offset": 94,
+            "n": 37,
+            "obs_start": 0,
+            "obs_end": 37,
+            "axis": "column",
+            "family": "Tears (AU)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 4.909016578077128e-16,
+            "excess_bits": 377.99820892347856,
+            "log10_chance": -113.7887991932274,
+            "loc": null,
+            "scale": null,
+            "a": 0.005,
+            "b": 0.014999999999999994,
+            "max_abs_resid": 6.938893903907228e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.005,
+              "b": 0.015,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform:w1",
+            "seed": 42,
+            "offset": 131,
+            "n": 37,
+            "obs_start": 0,
+            "obs_end": 37,
+            "axis": "column",
+            "family": "HA (AU)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 3.596438071646402e-16,
+            "excess_bits": 377.49038258450156,
+            "log10_chance": -113.63592823260711,
+            "loc": null,
+            "scale": null,
+            "a": 0.0049999999999999975,
+            "b": 0.015000000000000003,
+            "max_abs_resid": 5.204170427930421e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.005,
+              "b": 0.015,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform:w1",
+            "seed": 42,
+            "offset": 168,
+            "n": 37,
+            "obs_start": 0,
+            "obs_end": 37,
+            "axis": "column",
+            "family": "XHA (AU)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.139480850197082e-16,
+            "excess_bits": 382.2094668267741,
+            "log10_chance": -115.05651414159637,
+            "loc": null,
+            "scale": null,
+            "a": 0.005000000000000001,
+            "b": 0.014999999999999996,
+            "max_abs_resid": 6.938893903907228e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B3",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.005,
+              "b": 0.015,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform:w1",
+            "seed": 42,
+            "offset": 205,
+            "n": 37,
+            "obs_start": 0,
+            "obs_end": 37,
+            "axis": "column",
+            "family": "Tears + HA (AU",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.921719158217011e-16,
+            "excess_bits": 377.32861653557904,
+            "log10_chance": -113.58723179960138,
+            "loc": null,
+            "scale": null,
+            "a": 0.0049999999999999975,
+            "b": 0.014999999999999998,
+            "max_abs_resid": 8.673617379884035e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B4",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.005,
+              "b": 0.015,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform:w1",
+            "seed": 42,
+            "offset": 242,
+            "n": 37,
+            "obs_start": 0,
+            "obs_end": 37,
+            "axis": "column",
+            "family": "Tears + XHA (AU)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 4.743828974579865e-16,
+            "excess_bits": 378.8065346732041,
+            "log10_chance": -114.03212949016238,
+            "loc": null,
+            "scale": null,
+            "a": 0.004999999999999999,
+            "b": 0.015,
+            "max_abs_resid": 6.938893903907228e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B5",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.005,
+              "b": 0.015,
+              "decimals": 3,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 42: 5 matched block(s) ----\nimport numpy as np\nnp.random.seed(42)\n# stream position 94: sheet Baseline spectra Tears (AU) axis column [family] obs[0:37] (source coordinate units; tier 1, n=37, max|resid|=6.94e-18)\nnp.random.uniform(0.005, 0.02, 37)\n# stream position 131: sheet Baseline spectra HA (AU) axis column [family] obs[0:37] (source coordinate units; tier 1, n=37, max|resid|=5.20e-18)\nnp.random.uniform(0.005, 0.02, 37)\n# stream position 168: sheet Baseline spectra XHA (AU) axis column [family] obs[0:37] (source coordinate units; tier 1, n=37, max|resid|=6.94e-18)\nnp.random.uniform(0.005, 0.02, 37)\n# stream position 205: sheet Baseline spectra Tears + HA (AU axis column [family] obs[0:37] (source coordinate units; tier 1, n=37, max|resid|=8.67e-18)\nnp.random.uniform(0.005, 0.02, 37)\n# stream position 242: sheet Baseline spectra Tears + XHA (AU) axis column [family] obs[0:37] (source coordinate units; tier 1, n=37, max|resid|=6.94e-18)\nnp.random.uniform(0.005, 0.02, 37)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2",
+            "F1B3",
+            "F1B4",
+            "F1B5"
+          ],
+          "all_reproduced": true,
+          "python": "185 of 185 claimed values reproduced.",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/pone.0346333.s001.xlsx",
+          "cells": [
+            "B2:B38"
+          ],
+          "label": "Tears (AU)",
+          "approximate": false,
+          "sheet": "Baseline spectra"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/pone.0346333.s001.xlsx",
+          "cells": [
+            "C2:C38"
+          ],
+          "label": "HA (AU)",
+          "approximate": false,
+          "sheet": "Baseline spectra"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/pone.0346333.s001.xlsx",
+          "cells": [
+            "D2:D38"
+          ],
+          "label": "XHA (AU)",
+          "approximate": false,
+          "sheet": "Baseline spectra"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/pone.0346333.s001.xlsx",
+          "cells": [
+            "E2:E38"
+          ],
+          "label": "Tears + HA (AU",
+          "approximate": false,
+          "sheet": "Baseline spectra"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/pone.0346333.s001.xlsx",
+          "cells": [
+            "F2:F38"
+          ],
+          "label": "Tears + XHA (AU)",
+          "approximate": false,
+          "sheet": "Baseline spectra"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'pone.0346333.s001.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/pone.0346333.s001.xlsx, sheet 'Baseline spectra').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_878a3d01c495e352",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1371--journal.pone.0346333.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; pone.0346333.s001.xlsx: 85 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T20:56:31+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Optimizing topical antibiotic delivery in dogs: Tear film pharmacokinetics of moxifloxacin following pre-treatment with hyaluronic acid"
+}
