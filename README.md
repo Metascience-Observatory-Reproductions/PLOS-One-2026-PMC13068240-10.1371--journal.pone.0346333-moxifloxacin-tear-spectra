@@ -122,7 +122,7 @@ Absorbance (AU), shown to 6 decimals; `compare.csv` has all 37 rows at full prec
   values do not match them as a uniform or normal scaling (largest |r| 0.54 and 0.61, observation
   8 above). Possible explanations: draws used for other, unpublished values, or an
   earlier version of the same script.
-- **The other sheets.** The detector's original screen of the workbook (`screen/run_meta.json`)
+- **The other sheets.** The detector's original screen of the workbook (the screen's run record)
   tested 85 numeric sequences across all sheets and filed only the five Baseline-spectra
   columns (`screen/findings.v2.json`). The Hylogel 0.2% and Oculenis 0.75% absorbances, and the
   concentrations derived from them, were therefore not matched by any generator and seed of
