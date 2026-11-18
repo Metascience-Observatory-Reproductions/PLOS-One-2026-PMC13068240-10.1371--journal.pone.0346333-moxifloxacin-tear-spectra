@@ -51,6 +51,8 @@ workbook's truncated header `Tears + HA (AU`).
 ## Finding
 
 ```python
+import numpy as np
+
 rs = np.random.RandomState(42)          # np.random.seed(42)
 rs.randint(0, 2**16)                    # one 32-bit word
 rs.random_sample(94)                    # 94 draws, use not identified
